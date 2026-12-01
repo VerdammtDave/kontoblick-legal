@@ -1,13 +1,19 @@
 {
-    "version":  "5.2.5",
-    "file":  "Kontoblick-Beta-Setup-5.2.5.exe",
-    "sha256":  "893ba4ca2984324b871bdbe328b9a143a7b91253c76b507a35461b89b720128d",
-    "size":  18612736,
+    "version":  "5.2.6",
+    "file":  "Kontoblick-Beta-Setup-5.2.6.exe",
+    "sha256":  "b15ac91dc692c4c5ad6b78ca57968c6e24329e9ea00296b3f3f4eaaee2851f31",
+    "size":  18616320,
     "virustotal":  false,
     "notes":  [
-                  "Behoben: Scheiterte ein Update, das Kontoblick selbst installiert, schloss sich die App ohne Hinweis und startete nicht neu. Jetzt öffnet sich das Setup mit der Fehlermeldung. Dort kannst du es erneut versuchen oder die bisherige Version weiter nutzen."
+                  "Neu: Bei jeder Schuld mit Rate steht jetzt, wann voraussichtlich die letzte Rate fällig ist. Kontoblick zählt dafür die übrigen Raten ab der nächsten fälligen Monat für Monat weiter. Ist ein Fälligkeitstag hinterlegt, steht das genaue Datum da, sonst der Monat."
               ],
     "history":  [
+                    {
+                        "version":  "5.2.6",
+                        "notes":  [
+                                      "Neu: Bei jeder Schuld mit Rate steht jetzt, wann voraussichtlich die letzte Rate fällig ist. Kontoblick zählt dafür die übrigen Raten ab der nächsten fälligen Monat für Monat weiter. Ist ein Fälligkeitstag hinterlegt, steht das genaue Datum da, sonst der Monat."
+                                  ]
+                    },
                     {
                         "version":  "5.2.5",
                         "notes":  [

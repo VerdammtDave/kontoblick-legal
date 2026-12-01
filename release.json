@@ -1,13 +1,21 @@
 {
-    "version":  "5.2.6",
-    "file":  "Kontoblick-Beta-Setup-5.2.6.exe",
-    "sha256":  "b15ac91dc692c4c5ad6b78ca57968c6e24329e9ea00296b3f3f4eaaee2851f31",
-    "size":  18616320,
+    "version":  "5.2.7",
+    "file":  "Kontoblick-Beta-Setup-5.2.7.exe",
+    "sha256":  "decf3ae5975f36b479855783754349205e81407d457e73a585c0f9b98318f911",
+    "size":  18621952,
     "virustotal":  false,
     "notes":  [
-                  "Neu: Bei jeder Schuld mit Rate steht jetzt, wann voraussichtlich die letzte Rate fällig ist. Kontoblick zählt dafür die übrigen Raten ab der nächsten fälligen Monat für Monat weiter. Ist ein Fälligkeitstag hinterlegt, steht das genaue Datum da, sonst der Monat."
+                  "Neu: Beim Tagesgeld lassen sich die geschätzten Zinsen anpassen. Liegt die Schätzung über dem, was die Bank wirklich angibt, trägst du unter „Geschätzte Zinsen anpassen“ den richtigen Betrag ein. Ab da schätzt Kontoblick von diesem Betrag aus weiter.",
+                  "Neu: Buchungen beim Tagesgeld (Einzahlung, Auszahlung, Zinsen) lassen sich mit einem Klick ändern, zum Beispiel zu hoch eingetragene Zinsen. Bisher ging nur Löschen."
               ],
     "history":  [
+                    {
+                        "version":  "5.2.7",
+                        "notes":  [
+                                      "Neu: Beim Tagesgeld lassen sich die geschätzten Zinsen anpassen. Liegt die Schätzung über dem, was die Bank wirklich angibt, trägst du unter „Geschätzte Zinsen anpassen“ den richtigen Betrag ein. Ab da schätzt Kontoblick von diesem Betrag aus weiter.",
+                                      "Neu: Buchungen beim Tagesgeld (Einzahlung, Auszahlung, Zinsen) lassen sich mit einem Klick ändern, zum Beispiel zu hoch eingetragene Zinsen. Bisher ging nur Löschen."
+                                  ]
+                    },
                     {
                         "version":  "5.2.6",
                         "notes":  [

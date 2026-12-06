@@ -1,15 +1,19 @@
 {
-    "version":  "5.2.8",
-    "file":  "Kontoblick-Beta-Setup-5.2.8.exe",
-    "sha256":  "cf7d426e8bcf45f14ba78becdb078830c88fc518b81f4f6600acc64fa130933f",
+    "version":  "5.2.9",
+    "file":  "Kontoblick-Beta-Setup-5.2.9.exe",
+    "sha256":  "af613f793b6f20bc7466e82bc8b24e37e9600c90c082971c149fe4cf90eb98e2",
     "size":  18632704,
     "virustotal":  false,
     "notes":  [
-                  "Design: Neuer Versionsverlauf unter Updates. Alle Versionen stehen in einer Liste, jede Neuerung trägt links ihre Art (Neu, Verbessert, Behoben, Design, Geändert) in eigener Farbe. Deine installierte Version ist markiert. Auch die Update-Karte zeigt die Art jeder Neuerung.",
-                  "Geändert: Der Umschalter Stable/Dev erscheint nur noch, wenn gerade eine Test-Version bereitsteht.",
-                  "Behoben: Beim Deinstallieren löscht das Setup nur noch die Dateien, die es selbst installiert hat. Wer Kontoblick in einen Ordner mit eigenen Dateien installiert hatte, verlor sonst beim Entfernen alles darin."
+                  "Verbessert: Das Setup kann ohne Fenster installieren, wenn LAUDY HUB es startet. Am Programm selbst ändert sich nichts."
               ],
     "history":  [
+                    {
+                        "version":  "5.2.9",
+                        "notes":  [
+                                      "Verbessert: Das Setup kann ohne Fenster installieren, wenn LAUDY HUB es startet. Am Programm selbst ändert sich nichts."
+                                  ]
+                    },
                     {
                         "version":  "5.2.8",
                         "notes":  [

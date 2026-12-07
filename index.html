@@ -146,6 +146,26 @@ h2{font-size:clamp(30px,4.6vw,48px);line-height:1.1;letter-spacing:-1.4px;font-w
 .verify details p{margin-top:8px}
 .note{margin-top:26px;padding:16px 18px;border-radius:14px;background:rgba(255,159,10,.08);border:1px solid rgba(255,159,10,.25);color:#e9c98f;font-size:14.5px;text-align:left}
 .note b{color:#ffd58a}
+/* Hilfe bei Warnungen */
+.help{max-width:640px;margin:26px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.help h4{font-size:16px;margin-bottom:4px}
+.help p,.help li{color:var(--muted);font-size:14.5px}
+.help ol{margin:10px 0 0 20px;display:grid;gap:6px}
+.help b{color:var(--text)}
+.help a{color:#9fb4ff}
+.help h5{font-size:14.5px;margin:16px 0 2px;color:var(--text)}
+/* Fragen und Antworten */
+.faq{max-width:760px;margin:48px auto 0;display:grid;gap:10px;text-align:left}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px;transition:border-color .2s}
+.faq details[open]{border-color:rgba(124,92,255,.45)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:600;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:22px;line-height:1;color:var(--violet);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);font-size:15.5px;padding:0 0 18px}
+.faq details a{color:#9fb4ff}
+.ask .request{margin-top:10px;font-size:14.5px}
+.ask .request a{color:#9fb4ff}
 
 footer{padding:44px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}
@@ -167,6 +187,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
       <a href="#funktionen">Funktionen</a>
       <a href="#privat">Privatsphäre</a>
       <a href="#start">Erste Schritte</a>
+      <a href="#fragen">Fragen</a>
       <a class="btn small" href="#download">Herunterladen</a>
     </div>
   </div>
@@ -284,6 +305,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
       <div class="ask">
         <h3>Einladungs-Schlüssel eingeben</h3>
         <p>Du hast keinen? Frag die Person, die dir Kontoblick empfohlen hat.</p>
+        <p class="request small">Niemanden, der dich einladen kann? <a href="mailto:kontoblick@laudymedia.de?subject=Einladungs-Schl%C3%BCssel%20f%C3%BCr%20Kontoblick&body=Hallo%2C%0A%0Aich%20m%C3%B6chte%20Kontoblick%20in%20der%20Beta%20ausprobieren%20und%20bitte%20um%20einen%20Einladungs-Schl%C3%BCssel.%0A%0AViele%20Gr%C3%BC%C3%9Fe">Schlüssel per E-Mail anfragen</a></p>
         <form id="form" autocomplete="off">
           <input class="code" id="code" placeholder="KB-XXXX-XXXX-XXXX-XXXX" maxlength="40" spellcheck="false" aria-label="Einladungs-Schlüssel">
           <button class="btn" id="go" type="submit">Prüfen und herunterladen</button>
@@ -309,7 +331,70 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
         <p>Bei neuen Programmen fragt Windows (SmartScreen) vor dem ersten Start nach. Wähle <b>Weitere Informationen</b> und dann <b>Trotzdem ausführen</b>. Das Setup ist noch nicht digital signiert, deshalb erscheint die Rückfrage.</p>
       </details>
     </div>
+    <div class="help rv" id="warnung">
+      <h4>Windows oder dein Virenscanner warnt?</h4>
+      <p>Das kann bei neuen Programmen passieren. Das Setup ist noch nicht digital signiert und jede neue Version ist für Windows und Virenscanner eine bisher unbekannte Datei. Kontoblick selbst hat keinen Server und schickt keine Daten weg (siehe Privatsphäre).</p>
+      <h5>Windows fragt vor dem Start (SmartScreen)</h5>
+      <ol>
+        <li>Klick auf <b>Weitere Informationen</b>.</li>
+        <li>Dann auf <b>Trotzdem ausführen</b>.</li>
+      </ol>
+      <h5>Der Virenscanner blockiert oder löscht die Datei (zum Beispiel Bitdefender)</h5>
+      <ol>
+        <li>Rechne die Prüfsumme der Datei nach (siehe „Datei prüfen“ oben). Stimmt sie, ist die Datei unverändert.</li>
+        <li>Erlaube die Datei in deinem Virenscanner oder nimm sie aus der Quarantäne. Bei Bitdefender geht das unter <b>Schutz › Antivirus › Einstellungen › Ausnahmen</b>. Die Namen der Menüs können je nach Version abweichen.</li>
+        <li>Lade das Setup danach noch einmal herunter und starte es.</li>
+        <li>Hilft das nicht, schreib kurz an <a href="mailto:kontoblick@laudymedia.de?subject=Virenscanner%20blockiert%20das%20Kontoblick-Setup">kontoblick@laudymedia.de</a> mit dem Namen deines Virenscanners und dem Text der Meldung.</li>
+      </ol>
+    </div>
     <p class="small" style="margin-top:22px">Windows 10 oder 11 · 64 Bit · Beta</p>
+  </div>
+</section>
+
+<section id="fragen" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow rv">Fragen</div>
+      <h2 class="rv d1">Kurz beantwortet.</h2>
+    </div>
+    <div class="faq rv">
+      <details>
+        <summary>Kann Kontoblick Geld überweisen oder etwas an meinem Konto ändern?</summary>
+        <p>Nein. Kontoblick hat nur lesenden Zugriff. Die Freigabe gibst du bei deiner Bank, und du kannst sie dort jederzeit widerrufen.</p>
+      </details>
+      <details>
+        <summary>Wo werden meine Daten gespeichert?</summary>
+        <p>Nur auf deinem Computer, in einer verschlüsselten Datei (AES-256). Der Schlüssel steckt im Windows-Anmeldespeicher. Kontoblick hat keinen Server, der deine Konten sieht, und kein Tracking.</p>
+      </details>
+      <details>
+        <summary>Was ist Enable Banking, und warum brauche ich es?</summary>
+        <p>Enable Banking ist die offizielle Bankschnittstelle, über die Kontoblick deine Umsätze liest. Für Privatpersonen ist der Zugang kostenlos. Die App führt dich Schritt für Schritt durch die Anmeldung.</p>
+      </details>
+      <details>
+        <summary>Welche Banken funktionieren?</summary>
+        <p>In der App wählst du deine Bank aus der Liste der Banken, die über Enable Banking erreichbar sind. Freigegeben wird per Push-TAN bei deiner Bank. Kontoblick holt danach bis zu zwei Jahre Verlauf.</p>
+      </details>
+      <details>
+        <summary>Wie bekomme ich einen Einladungs-Schlüssel?</summary>
+        <p>Kontoblick ist noch in der Beta und nur mit Einladungs-Schlüssel nutzbar. Frag die Person, die dir Kontoblick empfohlen hat, oder <a href="mailto:kontoblick@laudymedia.de?subject=Einladungs-Schl%C3%BCssel%20f%C3%BCr%20Kontoblick">schreib uns kurz per E-Mail</a>.</p>
+      </details>
+      <details>
+        <summary>Warum warnt Windows oder mein Virenscanner?</summary>
+        <p>Das Setup ist noch nicht digital signiert, deshalb fragen Windows und manche Virenscanner bei neuen Versionen nach. Was du dann tun kannst, steht <a href="#warnung">weiter oben im Download-Bereich</a>.</p>
+      </details>
+      <details>
+        <summary>Läuft Kontoblick auch auf Mac, Handy oder im Browser?</summary>
+        <p>Nein, vorerst nur auf Windows 10 und 11 (64 Bit).</p>
+      </details>
+      <details>
+        <summary>Wie bekomme ich Updates?</summary>
+        <p>Neue Versionen findest du in der App unter „Updates“. Das neue Setup aktualisiert die bestehende Installation, deine Daten bleiben erhalten.</p>
+      </details>
+      <details>
+        <summary>Wie entferne ich Kontoblick wieder?</summary>
+        <p>Über Windows unter „Apps“ (Einstellungen). Das Deinstallationsprogramm löscht nur die Dateien, die das Setup selbst angelegt hat. Deine gespeicherten Daten löschst du dabei nur, wenn du es ausdrücklich ankreuzt.</p>
+      </details>
+    </div>
   </div>
 </section>
 

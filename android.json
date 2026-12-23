@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "build": 5,
+  "url": "https://github.com/VerdammtDave/kontoblick-legal/releases/download/android-0.4.0/Kontoblick-Android-BETA-0.4.0.apk",
+  "sha256": "3c5a5da2a23c17481de33f2ae4f045d5498545c0a159efaa8194c0abab52d5cc",
+  "size": 30079082,
+  "notes": [
+    "Neu: Die App findet neue Versionen selbst und lädt sie auf Antippen. Android fragt danach nur noch, ob sie installiert werden soll."
+  ]
+}

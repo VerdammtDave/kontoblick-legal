@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="Umsätze, Budgets, Sparziele und Schulden an einem Ort. Privat und lokal auf deinem PC.">
 <meta name="twitter:image" content="https://kontoblick.laudymedia.de/img/og.png">
 <meta name="theme-color" content="#7c5cff">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add('is-android')</script>
 <link rel="icon" href="img/favicon.png">
 <style>
 :root{
@@ -74,6 +74,20 @@ h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text
 .window::after{content:"";position:absolute;left:0;right:0;bottom:0;height:32%;background:linear-gradient(to bottom,transparent,var(--bg) 94%);pointer-events:none}
 .hero .shot-hero{transform:perspective(1600px) rotateX(5deg);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .hero .shot-hero.in{transform:perspective(1600px) rotateX(0)}
+
+/* Android App */
+.phone{display:none;align-items:center;gap:14px;max-width:440px;margin:0 auto 26px;padding:14px 16px;text-align:left;text-decoration:none;background:rgba(124,92,255,.16);border:1px solid rgba(124,92,255,.45);border-radius:18px}
+.is-android .phone{display:flex}
+.phone img{width:44px;height:44px;flex:none}
+.phone b{display:block;font-size:16px}.phone span span{display:block;color:var(--muted);font-size:14px}
+.phone i{font-style:normal;margin-left:auto;flex:none;background:var(--grad);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14.5px}
+.tag{display:inline-block;vertical-align:middle;padding:3px 9px;border-radius:7px;background:rgba(255,159,10,.16);color:#ff9f0a;font-size:12.5px;font-weight:700}
+.android{display:flex;align-items:center;gap:26px;max-width:640px;margin:26px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.android img{width:132px;height:132px;border-radius:12px;flex:none}
+.android h4{font-size:19px;margin-bottom:6px}.android p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.android a.btn{color:#fff}
+.is-android .android img{display:none}
+@media(max-width:560px){.android{flex-direction:column;align-items:flex-start}}
 
 /* Sektionen */
 section{padding:96px 0}
@@ -195,9 +209,10 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="pill rv"><i></i>Beta · nur mit Einladung · für Windows</div>
+    <a class="phone" href="android.html"><img src="img/logo.png" alt="" width="44" height="44"><span><b>Kontoblick für Android</b><span>BETA für dein Smartphone</span></span><i>Laden</i></a>
+    <div class="pill rv"><i></i>Beta · nur mit Einladung · für Windows, dazu eine Android App</div>
     <h1 class="rv d1">Dein Konto<br>im <span>Blick.</span></h1>
-    <p class="lead rv d2">Umsätze, Budgets, Sparziele und Schulden deiner Bankkonten an einem Ort. Direkt auf deinem PC, verschlüsselt, ohne Anmeldung und ohne Tracking.</p>
+    <p class="lead rv d2">Umsätze, Budgets, Sparziele und Schulden deiner Bankkonten an einem Ort. Direkt auf deinem PC und auf Wunsch auf dem Smartphone, verschlüsselt, ohne Anmeldung und ohne Tracking.</p>
     <div class="cta rv d3">
       <a class="btn" href="#download">Kontoblick herunterladen</a>
       <a class="btn ghost" href="#funktionen">Was kann es?</a>
@@ -268,7 +283,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
     <div class="center">
       <div class="eyebrow rv">Privatsphäre</div>
       <h2 class="rv d1">Deine Daten bleiben bei dir.</h2>
-      <p class="sub rv d2">Kontoblick hat keinen Server, der deine Konten sieht. Alles passiert auf deinem Computer.</p>
+      <p class="sub rv d2">Kontoblick hat keinen Server, der deine Konten sieht. Alles passiert auf deinen eigenen Geräten.</p>
     </div>
     <div class="grid3">
       <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h4>Verschlüsselt gespeichert</h4><p>Umsätze und Einstellungen liegen in einer verschlüsselten Datei (AES-256). Der Schlüssel steckt im Windows-Anmeldespeicher.</p></div>
@@ -333,7 +348,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
     </div>
     <div class="help rv" id="warnung">
       <h4>Windows oder dein Virenscanner warnt?</h4>
-      <p>Das kann bei neuen Programmen passieren. Das Setup ist noch nicht digital signiert und jede neue Version ist für Windows und Virenscanner eine bisher unbekannte Datei. Kontoblick selbst hat keinen Server und schickt keine Daten weg (siehe Privatsphäre).</p>
+      <p>Das kann bei neuen Programmen passieren. Das Setup ist noch nicht digital signiert und jede neue Version ist für Windows und Virenscanner eine bisher unbekannte Datei. Deine Konten und Umsätze schickt Kontoblick an keinen Server von uns (was sonst übertragen wird, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>).</p>
       <h5>Windows fragt vor dem Start (SmartScreen)</h5>
       <ol>
         <li>Klick auf <b>Weitere Informationen</b>.</li>
@@ -348,6 +363,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
       </ol>
     </div>
     <p class="small" style="margin-top:22px">Windows 10 oder 11 · 64 Bit · Beta</p>
+    <div class="android rv" id="android">
+      <img src="img/qr-android.svg" alt="QR-Code zur Android App" width="132" height="132" loading="lazy">
+      <div>
+        <h4>Android App <span class="tag">BETA</span></h4>
+        <p>Dein Kontoblick auf dem Smartphone, verschlüsselt mit deinem PC verbunden. Scanne den Code oder öffne die Seite auf deinem Android-Gerät.</p>
+        <a class="btn small" href="android.html">Zur Android App</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -364,7 +387,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
       </details>
       <details>
         <summary>Wo werden meine Daten gespeichert?</summary>
-        <p>Nur auf deinem Computer, in einer verschlüsselten Datei (AES-256). Der Schlüssel steckt im Windows-Anmeldespeicher. Kontoblick hat keinen Server, der deine Konten sieht, und kein Tracking.</p>
+        <p>Auf deinem Computer, in einer verschlüsselten Datei (AES-256). Der Schlüssel steckt im Windows-Anmeldespeicher. Verbindest du die Android App, liegt auf dem Smartphone eine eigene verschlüsselte Kopie. Kontoblick hat keinen Server, der deine Konten sieht, und kein Tracking.</p>
       </details>
       <details>
         <summary>Was ist Enable Banking, und warum brauche ich es?</summary>
@@ -384,7 +407,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
       </details>
       <details>
         <summary>Läuft Kontoblick auch auf Mac, Handy oder im Browser?</summary>
-        <p>Nein, vorerst nur auf Windows 10 und 11 (64 Bit).</p>
+        <p>Kontoblick läuft auf Windows 10 und 11 (64 Bit). Dazu gibt es eine <a href="android.html">Android App (BETA)</a>, die sich mit deinem PC verbindet. Für Mac, iPhone und den Browser gibt es vorerst nichts.</p>
       </details>
       <details>
         <summary>Wie bekomme ich Updates?</summary>
@@ -402,6 +425,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
   <div class="wrap">
     <span>© 2026 Kontoblick</span>
     <div class="links">
+      <a href="android.html">Android App</a>
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>
       <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>

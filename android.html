@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontoblick für Android – BETA herunterladen</title>
+<meta name="description" content="Die Kontoblick Android App (BETA): deine Konten, Budgets, Schulden und Ziele auf dem Smartphone, verschlüsselt mit deinem PC verbunden.">
+<link rel="canonical" href="https://kontoblick.laudymedia.de/android.html">
+<meta name="theme-color" content="#05050a">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{color-scheme:dark;--bg:#05050a;--card:#13131c;--line:rgba(255,255,255,.09);--text:#f5f5f7;--muted:#9a9aa8;--orange:#ff9f0a;--grad:linear-gradient(135deg,#1b6dff 0%,#7c5cff 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.55 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#9fb4ff}
+main{width:min(620px,100% - 40px);margin:0 auto;padding:28px 0 60px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px}
+h1{font-size:clamp(32px,8vw,46px);line-height:1.08;letter-spacing:-1.3px;font-weight:800;margin-top:38px}
+.tag{display:inline-block;vertical-align:middle;margin-left:8px;padding:4px 10px;border-radius:8px;background:rgba(255,159,10,.16);color:var(--orange);font-size:14px;font-weight:700;letter-spacing:.3px}
+.lead{color:var(--muted);font-size:17.5px;margin:14px 0 26px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:14px 24px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;font-size:17px;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:rgba(255,255,255,.08);font-weight:600;font-size:15px;min-height:48px;margin-top:18px}
+.info{color:var(--muted);font-size:14px;text-align:center;margin-top:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:20px}
+.box h2{font-size:19px;letter-spacing:-.3px;margin-bottom:8px}
+.box p,.box li{color:var(--muted);font-size:15.5px}
+.box b{color:var(--text)}
+.box ol{margin:4px 0 0 20px;display:grid;gap:9px}
+.warn{background:rgba(255,159,10,.08);border-color:rgba(255,159,10,.28)}
+.scan{display:flex;gap:24px;align-items:center}
+.scan img{width:170px;height:170px;border-radius:14px;flex:none}
+@media(max-width:480px){.scan{flex-direction:column;align-items:flex-start}}
+code{display:block;margin-top:10px;font:12.5px/1.5 Consolas,monospace;color:#d8d8e8;word-break:break-all}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="./"><img src="img/logo.png" alt="" width="30" height="30">Kontoblick</a>
+  <h1>Kontoblick für Android <span class="tag">BETA</span></h1>
+  <p class="lead">Deine Konten, Budgets, Schulden und Ziele auf dem Smartphone. Die Daten kommen verschlüsselt direkt von deinem PC.</p>
+
+  <div class="box warn" id="iphone" hidden style="margin:0 0 20px">
+    <h2>Das ist ein iPhone oder iPad</h2>
+    <p>Kontoblick gibt es für Smartphones bisher nur auf Android. Die Datei unten lässt sich hier nicht installieren.</p>
+  </div>
+
+  <div class="box" id="desktop" hidden style="margin:0 0 20px">
+    <div class="scan">
+      <img src="img/qr-android.svg" alt="QR-Code zu dieser Seite" width="170" height="170">
+      <div><h2>Mit dem Smartphone scannen</h2><p>Öffne die Kamera auf deinem Android-Gerät und halte sie auf den Code. Dort kannst du die App direkt herunterladen.</p></div>
+    </div>
+  </div>
+
+  <a class="btn" id="apk" href="https://github.com/VerdammtDave/kontoblick-legal/releases/download/android-0.3.1/Kontoblick-Android-BETA-0.3.1.apk">App herunterladen</a>
+  <p class="info">Version 0.3.1 · 28,7 MB · ab Android 7, 64 Bit</p>
+
+  <div class="box">
+    <h2>So installierst du sie</h2>
+    <ol>
+      <li>Tippe auf <b>App herunterladen</b> und öffne danach die Datei.</li>
+      <li>Android fragt, ob dein Browser Apps installieren darf. Erlaube es für diese Installation. Das passiert, weil die App nicht aus dem Play Store kommt.</li>
+      <li>Öffne Kontoblick am PC und geh auf <b>Profil</b>, <b>Smartphone</b>, <b>Verbinden</b>.</li>
+      <li>Scanne den Code in der App. PC und Smartphone müssen dafür im selben WLAN sein.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>Du brauchst Kontoblick am PC</h2>
+    <p>Die App zeigt die Daten aus deinem Kontoblick auf Windows, mindestens Version 5.4.1. Ohne PC kannst du sie dir mit Beispieldaten ansehen.</p>
+    <a class="btn ghost" href="./#download">Kontoblick für Windows</a>
+  </div>
+
+  <div class="box warn">
+    <h2>Noch ganz frisch</h2>
+    <p>Die App ist in einem sehr frühen Stand, es können noch viele Fehler drin sein. Melde sie bitte direkt in der App unter <b>Einstellungen</b>. Neue Versionen findest du auf dieser Seite, du installierst sie einfach über die alte.</p>
+  </div>
+
+  <div class="box">
+    <h2>Datei prüfen</h2>
+    <p>Prüfsumme (SHA-256) der App-Datei:</p>
+    <code>cdb7adf706b563b55d300cb05558efb8689759a7f21516952497ac5bce4763da</code>
+  </div>
+
+  <p class="info" style="margin-top:28px"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></p>
+</main>
+<script>
+const ua = navigator.userAgent;
+const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+if (ios) document.getElementById('iphone').hidden = false;
+else if (!/Android/i.test(ua)) {
+  document.getElementById('desktop').hidden = false;
+  document.getElementById('apk').textContent = 'Datei hier herunterladen (APK)';
+}
+</script>
+</body>
+</html>

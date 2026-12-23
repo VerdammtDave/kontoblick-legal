@@ -1,363 +1,401 @@
 {
-    "version":  "5.2.9",
-    "file":  "Kontoblick-Beta-Setup-5.2.9.exe",
-    "sha256":  "af613f793b6f20bc7466e82bc8b24e37e9600c90c082971c149fe4cf90eb98e2",
-    "size":  18632704,
-    "virustotal":  false,
-    "notes":  [
-                  "Verbessert: Das Setup kann ohne Fenster installieren, wenn LAUDY HUB es startet. Am Programm selbst ändert sich nichts."
-              ],
-    "history":  [
-                    {
-                        "version":  "5.2.9",
-                        "notes":  [
-                                      "Verbessert: Das Setup kann ohne Fenster installieren, wenn LAUDY HUB es startet. Am Programm selbst ändert sich nichts."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.8",
-                        "notes":  [
-                                      "Design: Neuer Versionsverlauf unter Updates. Alle Versionen stehen in einer Liste, jede Neuerung trägt links ihre Art (Neu, Verbessert, Behoben, Design, Geändert) in eigener Farbe. Deine installierte Version ist markiert. Auch die Update-Karte zeigt die Art jeder Neuerung.",
-                                      "Geändert: Der Umschalter Stable/Dev erscheint nur noch, wenn gerade eine Test-Version bereitsteht.",
-                                      "Behoben: Beim Deinstallieren löscht das Setup nur noch die Dateien, die es selbst installiert hat. Wer Kontoblick in einen Ordner mit eigenen Dateien installiert hatte, verlor sonst beim Entfernen alles darin."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.7",
-                        "notes":  [
-                                      "Neu: Beim Tagesgeld lassen sich die geschätzten Zinsen anpassen. Liegt die Schätzung über dem, was die Bank wirklich angibt, trägst du unter „Geschätzte Zinsen anpassen“ den richtigen Betrag ein. Ab da schätzt Kontoblick von diesem Betrag aus weiter.",
-                                      "Neu: Buchungen beim Tagesgeld (Einzahlung, Auszahlung, Zinsen) lassen sich mit einem Klick ändern, zum Beispiel zu hoch eingetragene Zinsen. Bisher ging nur Löschen."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.6",
-                        "notes":  [
-                                      "Neu: Bei jeder Schuld mit Rate steht jetzt, wann voraussichtlich die letzte Rate fällig ist. Kontoblick zählt dafür die übrigen Raten ab der nächsten fälligen Monat für Monat weiter. Ist ein Fälligkeitstag hinterlegt, steht das genaue Datum da, sonst der Monat."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.5",
-                        "notes":  [
-                                      "Behoben: Scheiterte ein Update, das Kontoblick selbst installiert, schloss sich die App ohne Hinweis und startete nicht neu. Jetzt öffnet sich das Setup mit der Fehlermeldung. Dort kannst du es erneut versuchen oder die bisherige Version weiter nutzen."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.4",
-                        "notes":  [
-                                      "Neu: Steht dein Feedback auf „Nachfrage“, kannst du direkt in Kontoblick darauf antworten. Deine Antwort erscheint im Verlauf, und das Feedback geht zurück an den Entwickler.",
-                                      "Behoben: Auf kleineren Bildschirmen oder mit hoher Skalierung (etwa Laptops mit 125–150 %) ragte das Fenster beim Start über den Bildschirmrand. Passt die gemerkte Größe nicht, startet Kontoblick jetzt maximiert.",
-                                      "Neu: Eigene Benachrichtigungen im Kontoblick-Design mit eigenem Klang, unten rechts über der Taskleiste. Mehrere Meldungen stapeln sich, ein Klick öffnet Kontoblick an der passenden Stelle. Bei „Nicht stören“, im Vollbild oder bei gesperrtem Bildschirm bleibt Kontoblick still. Klappt das eigene Fenster nicht, kommen wie bisher die Windows-Benachrichtigungen."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.3",
-                        "notes":  [
-                                      "Neu: „Mit Windows starten“ im Profil unter „Fenster“. Eingeschaltet startet Kontoblick bei der Windows-Anmeldung still im Hintergrund: Das Fenster bleibt zu, das Symbol neben der Uhr öffnet es. Der Schalter folgt auch Änderungen im Task-Manager; beim Deinstallieren wird der Eintrag entfernt.",
-                                      "Geändert: Als Herausgeber steht jetzt „LaudyMedia“ (Task-Manager, Apps \u0026 Features). Deine Daten ziehen dafür beim ersten Start einmal in den Ordner „LaudyMedia“ um; der alte Ordner bleibt als Sicherung liegen."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.2",
-                        "notes":  [
-                                      "Neu: Unter Konten gibt es „Tagesgeld hinzufügen“ für ein Tagesgeld, das sich nicht abrufen lässt. Es hat Buchungen: Einzahlung, Auszahlung und „Zinsen erhalten“. Der Stand ergibt sich aus Grundstand, Buchungen und Zinsen.",
-                                      "Neu: Zinssatz pro Jahr. Kontoblick schätzt daraus die aufgelaufenen Zinsen (einfache Tageszinsen) und kennzeichnet sie als Schätzung. Trägst du die echte Gutschrift der Bank ein, beginnt die Schätzung neu.",
-                                      "Neu: Überweisungen automatisch zuordnen. Heißt das Tagesgeld hier genauso wie bei der Bank („Urlaub“) und steht der Name in der Überweisung („To Urlaub“, „an Urlaub“), erscheint sie auf dem Konto als Einzahlung oder Auszahlung und zählt nicht als Ausgabe. Erkannt wird ab einem Stichtag, den du wählst; erkannte Buchungen lassen sich löschen.",
-                                      "Neu: Beim Tagesgeld (und bei von Hand geführten Sparzielen) entscheidest du mit dem Schalter „Zum Verfügbaren zählen“, ob der Betrag zu „Verfügbar“ und zum Finanzplan gehört. Bargeldkonten („Mitrechnen“) und Sparkonten der Bank („Sparkonto“) hatten diesen Schalter schon."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.1",
-                        "notes":  [
-                                      "Neu: Während der Beta meldet Kontoblick beim Start seine installierte Version zusammen mit der zufälligen Geräte-Kennung an den Entwickler, damit er sehen kann, wer auf dem neuesten Stand ist. Es werden keine Namen, E-Mail-Adressen oder Kontodaten gesendet. Zum öffentlichen Release entfällt das wieder.",
-                                      "Behoben: Ein Betrag mit Punkt und führender Null, zum Beispiel „0.500“, wurde als 500 gelesen. Jetzt sind es 50 Cent. Tausenderpunkte („1.234“) funktionieren wie bisher.",
-                                      "Behoben: Eine als Einnahme markierte Buchung mit leerem Namen machte alle Geldeingänge zur regelmäßigen Einnahme und verfälschte Cashflow und Finanzplan. Jetzt passt ein leerer Suchtext auf nichts.",
-                                      "Behoben: Beim Einspielen einer Sicherung können Belege nur noch im Kontoblick-Ordner landen, auch wenn die Sicherung aus unbekannter Quelle stammt.",
-                                      "Behoben: Der Dateiname eines Updates wird vor dem Speichern von Pfadanteilen befreit."
-                                  ]
-                    },
-                    {
-                        "version":  "5.2.0",
-                        "notes":  [
-                                      "Neu: Neues App-Symbol. Kontoblick bekommt ein neues Logo mit Bank, Geldbörse und Euro-Münze, in der App, im Installer, in der Taskleiste und auf der Webseite.",
-                                      "Behoben: Termine und Zeiträume verrutschen bei der Zeitumstellung nicht mehr (Stichtag, wöchentliche Zahlungen, Gehaltsmonat, Ablauf der Freigabe).",
-                                      "Behoben: Eine Schuld mit kurzem Namen (zum Beispiel „ING“) passt nicht mehr auf Buchungen wie „Shopping“. Der Name muss als ganzes Wort vorkommen.",
-                                      "Behoben: Wird eine Schuldzahlung zurückgenommen, die größer war als der Restbetrag, stimmt der Restbetrag danach wieder.",
-                                      "Behoben: Bei Schulden sind keine negativen Beträge mehr möglich.",
-                                      "Behoben: „Lohnsteuer“ zählt nicht mehr als Gehalt, und „Spa“ wird als Körperpflege erkannt.",
-                                      "Behoben: Gibt man im Budget-Feld keine Zahl ein, bleibt das bisherige Budget erhalten, statt gelöscht zu werden.",
-                                      "Neu: Die Sicherung enthält jetzt auch Belege und Profilbild. Ältere Sicherungen lassen sich weiter einspielen.",
-                                      "Neu: „Trennen“ beendet die Freigabe auch bei Enable Banking. Klappt das nicht (zum Beispiel ohne Internet), weist Kontoblick darauf hin.",
-                                      "Behoben: Bricht man bei der Bank die Freigabe ab, zeigt der Browser nicht mehr „Bank verbunden“. Fremde Aufrufe der Rückleitung brechen die Anmeldung nicht mehr ab.",
-                                      "Behoben: Ist die Datendatei beim Start kurz gesperrt (zum Beispiel durch den Virenscanner), versucht Kontoblick es erneut, statt auf einen älteren Stand auszuweichen."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.16",
-                        "notes":  [
-                                      "Neu: Wer Zugang zum Dev-Kanal hat, bekommt bei „Nach Updates suchen“ auch auf Stable eine neuere Test-Version angeboten. „Test-Version laden“ wechselt auf den Dev-Kanal und lädt sie, „Später“ bleibt auf Stable.",
-                                      "Neu: Wartet eine Test-Version, zeigt ein kleiner orangefarbener Punkt bei „Updates“ in der Seitenleiste das an. Unter „Updates“ steht dann ein Hinweis mit „Test-Version ansehen“."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.15",
-                        "notes":  [
-                                      "Behoben: Bei Buchungen von „Telekom Deutschland GmbH congstar“ erschien das Telekom-Logo statt congstar.",
-                                      "Neu: Buchungen lassen sich umbenennen. Im Fenster „Buchung bearbeiten“ gibt es den Bereich „Name“. Mit dem Schalter „Alle Buchungen mit diesem Namen umbenennen“ gilt der neue Name für alle gleichnamigen Buchungen. Unter dem neuen Namen steht klein der Originalname, und „Zurücksetzen“ stellt ihn wieder her. Abos, Schulden und Regeln erkennen Buchungen weiter am Originalnamen.",
-                                      "Neu: Logos für Deutsche Post, rufmobil.nrw, Starlight Express, gamescom, DoktorABC, Factory Dorsten/Bottrop und Joyn. EDEKA wird auch bei „E-Center“ erkannt, Too Good To Go auch bei „Too Good Too Go“ und „TGTG“. Das Movie-Park-Logo ist größer.",
-                                      "Neu: An eine Buchung lassen sich mehrere Belege anhängen (bis zu 10, JPG, PNG, WebP oder PDF). Bisherige Belege bleiben erhalten.",
-                                      "Neu: Hat ein Konto einen eigenen Namen, steht darunter klein der Originalname der Bank.",
-                                      "Neu: Logos für beyerdynamic, Deutsche Glasfaser, Die Grünen, Kreis Coesfeld und Apotheken. Burger King wird auch bei „Burger-King“ erkannt.",
-                                      "Neu: „Kreis Coesfeld“ zählt als Gebühren \u0026 Steuern.",
-                                      "Neu: Neue Symbole in der Seitenleiste: Bank mit vier Säulen bei Konten, Listensymbol bei Finanzplan, Karte bei Schulden und eine einzelne Sprechblase bei Feedback.",
-                                      "Behoben: Wurde der PC heruntergefahren, während Kontoblick lief, meldete der nächste Start fälschlich „unerwartet beendet“. Das Herunterfahren wird jetzt früher erkannt und gilt nicht mehr als Absturz.",
-                                      "Neu: Absturzfenster. Wurde Kontoblick unerwartet beendet, öffnet sich beim nächsten Start ein Fenster mit dem Crashlog (ohne Kontodaten). Du kannst ihn als „Crashlog.txt“ speichern oder mit einem Klick im Feedback anhängen.",
-                                      "Neu: Feedback überarbeitet. Bis zu 6 Anhänge pro Nachricht (Bilder, Textdateien, Crashlog.txt), auch per Drag \u0026 Drop. Eigene Nachrichten lassen sich löschen. Im Eingang (Entwickler) liegen Neues, In Arbeit, „Später“ und Erledigtes in getrennten Fächern, „Kommt später“ blockiert den Eingang nicht mehr. Einladungen und Live-Status stehen gemeinsam unter „Verwaltung“. Die Datenbank-Neuerungen stehen in supabase/feedback-v2.sql.",
-                                      "Neu: „Aktualisieren“ sitzt jetzt rechts auf der Höhe der Monatswahl statt unten links in der Seitenleiste.",
-                                      "Neu: „Letzte Buchungen“ zeigt zehn Einträge pro Seite mit einem schmalen Seitenwechsel darunter.",
-                                      "Neu: Firmenlogos. Bekannte Marken (zum Beispiel Amazon, Lidl, REWE, Netflix, Spotify, PayPal, Deutsche Bahn, Kinoheld, Aral, DHL; rund 125) zeigen in Buchungen, im Buchungsfenster und bei den Abos ihr Logo statt eines Buchstabens. Die Logos sind in der App enthalten: Es wird nichts aus dem Internet geladen und kein Händlername an einen Dienst gesendet. Unbekannte Händler behalten den Buchstaben, es wird nie geraten.",
-                                      "Neu: Das Fenster „Buchung bearbeiten“ ist neu gestaltet: Kopf mit Händler-Badge und Farbhauch der Kategorie, Kategorien mit Farbpunkt, Notiz, Umbuchung und Beleg als übersichtliche Karten.",
-                                      "Neu: Frischere Optik. Klarere, größere Symbole in der Seitenleiste, farbige Karten bei Einnahmen, Ausgaben und Gespart und ein weicher Farbverlauf im Hintergrund.",
-                                      "Behoben: Bei Sparkassen stand bei den Konten „Freigabe nicht mehr gültig“, obwohl die Freigabe noch lief. In Wahrheit hatte die Bank nur das Tageslimit für automatische Abrufe gemeldet (PSD2). Jetzt sagt Kontoblick das auch so und zeigt den zuletzt gespeicherten Stand.",
-                                      "Neu: Kontoblick schont das Abruf-Limit der Banken. Meldet die Bank das Tageslimit, fragt die App für dieses Konto heute nicht weiter an (auch nicht nach einem Neustart). Ältere Monate, die schon im Archiv liegen, und vorgemerkte Umsätze älterer Monate werden nicht mehr bei jedem Start neu geholt. Das sind deutlich weniger Anfragen pro Start.",
-                                      "Behoben: N26 und andere Banken lehnen vorgemerkte Umsätze bis zum Monatsende mit „Range cannot be in the future“ ab. Kontoblick liest jetzt auch den genauen Grund der Bank und wiederholt den Abruf mit „gestern“ als Enddatum. Vorher blieb dort ein Fehler stehen.",
-                                      "Behoben: „Error interacting with ASPSP“ heißt jetzt verständlich, dass die Bank selbst einen internen Fehler meldet. Scheitern nur ältere Monate bei der Bank, erscheint beim Konto kein Fehler mehr, solange der aktuelle Monat lädt.",
-                                      "Behoben: Lehnt die Bank nur die vorgemerkten Umsätze ab, lädt Kontoblick die gebuchten Umsätze trotzdem.",
-                                      "Behoben: „Freigabe nicht mehr gültig, verbinde neu“ erscheint nur noch, wenn die Freigabe laut Ablaufdatum wirklich abgelaufen ist. Sonst steht dort, dass die Bank diesen Abruf ablehnt. Ein Fehler verschwindet außerdem, sobald ein Abruf wieder klappt."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.14",
-                        "notes":  [
-                                      "Behoben: Sparkonten werden nicht mehr mitgerechnet. Kontoblick erkennt sie jetzt selbst, an der Kontoart der Bank oder am Namen (Sparkonto, Tagesgeld, Festgeld, Savings ...). Nicht jedes Sparkonto wird erkannt: Mit dem Schalter bei den Konten stellst du es jederzeit selbst ein.",
-                                      "Behoben: Konten mit seltsamen Bezeichnungen der Bank (Codes, Zahlenfolgen, Großbuchstaben) bekommen einen lesbaren Namen, zum Beispiel „Sparkonto ··1234“.",
-                                      "Behoben: Kommt das Gehalt am Monatsende mal ein, zwei Tage früher, zählt es jetzt zum richtigen Gehaltsmonat. Vorher stand dort „Keine Einnahmen“, und die Prognose im Finanzplan rutschte ins Minus. Ist das Gehalt ein paar Tage überfällig, rechnet der Finanzplan mit „heute“ statt ohne Einnahmen.",
-                                      "Behoben: Cashflow-Vorschau bei Einnahmen am Monatsende. Das Gehalt wird am üblichen Tag erwartet (zum Beispiel am 30.) und nicht mehr Tag für Tag nach vorn geschoben. Ist es ein paar Tage überfällig, steht es heute in der Vorschau, statt ganz zu fehlen.",
-                                      "Neu: „Das ist eine Einnahme“. In einer Einnahme-Buchung lässt sich festlegen, dass sie regelmäßig kommt (zum Beispiel Gehalt). Sie zählt dann in Cashflow und Finanzplan als monatliche Einnahme, auch wenn die automatische Erkennung sie nicht findet, etwa weil der Name wechselt oder die Beträge schwanken.",
-                                      "Neu: „Sonstiges aufräumen“ bei den Buchungen. Kontoblick zeigt die Händler aus „Sonstiges“ nacheinander, du wählst eine Kategorie, und sie gilt für alle bisherigen und künftigen Buchungen dieses Händlers."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.13",
-                        "notes":  [
-                                      "Neu: Dev-Kanal für ausgewählte Tester. Wer dafür freigeschaltet ist, kann unter „Updates“ zwischen Stable und Dev wechseln, Test-Versionen laden und melden, ob ein Fehler behoben ist. Für alle anderen ändert sich nichts."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.12",
-                        "notes":  [
-                                      "Behoben: Die Meldung „Die letzte Sitzung wurde nicht sauber beendet“ erschien manchmal beim Start, obwohl nichts schiefgelaufen war, zum Beispiel wenn Windows heruntergefahren oder du abgemeldet wurdest, während Kontoblick offen war. Das zählt jetzt als normales Beenden. Taucht die Meldung trotzdem noch auf, gib das bitte unter „Feedback“ als Fehler an."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.11",
-                        "notes":  [
-                                      "Verbessert: Beträge lassen sich jetzt auch mit Punkt statt Komma eingeben (zum Beispiel 12.50), etwa bei Schulden, Sparzielen, Budgets, Buchungen und im Plan. Die Schreibweise mit Komma und Tausenderpunkt (1.234,56) funktioniert weiter."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.10",
-                        "notes":  [
-                                      "Neu: Vorgemerkte Buchungen stehen jetzt getrennt von den gebuchten. In der Übersicht steht unter Letzte Buchungen eine Zeile Vorgemerkte Buchungen zum Aus- und Einklappen, auf der Seite Buchungen steht sie über den Tageslisten."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.9",
-                        "notes":  [
-                                      "Verbessert: Die Live-Meldung oben im Fenster hat jetzt eine fette Überschrift und darunter den Text, damit man sofort sieht, worum es geht."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.8",
-                        "notes":  [
-                                      "Neu: Läuft bei Kontoblick oder der Bank-Anbindung gerade etwas nicht rund, erscheint oben im Fenster eine farbige Meldung (rot bei Störungen, orange bei Warnungen, blau bei Hinweisen). Sie verschwindet von selbst, sobald das Problem behoben ist.",
-                                      "Behoben: Die Fenstergröße wird jetzt zuverlässig gemerkt, auch wenn man Kontoblick über X schließt.",
-                                      "Behoben: Beim Start kommt das Fenster nur noch ein einziges Mal nach vorn.",
-                                      "Behoben: Ein Rechtsklick auf das Kontoblick-Symbol neben der Uhr lässt ein offenes Fenster jetzt in Ruhe und zeigt das normale Windows-Menü.",
-                                      "Behoben: Startest du Kontoblick, obwohl es schon läuft, öffnet sich kein zweites Fenster mehr, das kurz aufpoppt. Das vorhandene Fenster kommt nach vorn."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.7",
-                        "notes":  [
-                                      "Neu: Kontoblick merkt sich die Größe des Fensters (und ob es maximiert war) und öffnet beim nächsten Start genau so, statt immer in der Standardgröße."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.6",
-                        "notes":  [
-                                      "Behoben: Buchungen vom selben Tag stehen jetzt in der richtigen Reihenfolge (neueste oben), auch bei Banken, die ihre Umsätze mit der ältesten zuerst liefern. Vorgemerkte Buchungen stehen am jeweiligen Tag ganz oben.",
-                                      "Neu (zum Testen): Bei Buchungen steht die Uhrzeit, sofern die Bank eine mitliefert. Eigene Buchungen zeigen immer ihre Uhrzeit.",
-                                      "Verbessert: Die Anleitung für Enable Banking ist kürzer und einfacher. Alle Angaben, die dort einzutragen sind, lassen sich mit einem Klick kopieren.",
-                                      "Neu: Bei Rückmeldungen gibt es den Stand Kommt später."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.5",
-                        "notes":  [
-                                      "Neu: Wer Kontoblick mit einem Schlüssel nutzt, kann jetzt selbst bis zu 2 Personen einladen (Feedback, Bereich Einladen). Du siehst, ob Einladungen offen oder eingelöst sind, kannst unbenutzte zurücknehmen und eingelöste sperren. Wer eingeladen wurde, kann nicht weiter einladen.",
-                                      "Datenschutz: Der Entwickler sieht nur Anzahlen, nie Namen. Deine Notiz zu einer Einladung bleibt auf deinem Computer."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.4",
-                        "notes":  [
-                                      "Behoben: Buchungen vom selben Tag bleiben jetzt in einer festen Reihenfolge (zuerst nach Datum und Uhrzeit) und springen nicht mehr durcheinander.",
-                                      "Behoben: Der Hinweis über ein unerwartetes Beenden erschien manchmal ohne Grund, zum Beispiel nach einem Update.",
-                                      "Behoben: Ändert man bei einer eigenen Buchung das Datum, bleibt die Uhrzeit erhalten."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.2",
-                        "notes":  [
-                                      "Behoben: Beim Verbinden einer Bank oder beim Aktualisieren erschien manchmal \"Connection closed before full header was received\". Kontoblick versucht es bei einer unterbrochenen Verbindung jetzt automatisch noch einmal. Hilft das nicht, steht eine verständliche Meldung da, was du prüfen kannst (Internet, VPN, Firewall, Virenscanner)."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.1",
-                        "notes":  [
-                                      "Behoben: Beim Verbinden einer Bank erschien manchmal \"Failed to create server socket ... port = 3000\". Ein abgebrochener oder gescheiterter früherer Versuch hielt die Rückmeldeadresse bis zu 10 Minuten besetzt. Sie wird jetzt sofort wieder freigegeben, und ein neuer Versuch ersetzt einen alten."
-                                  ]
-                    },
-                    {
-                        "version":  "5.1.0",
-                        "notes":  [
-                                      "Neu: Die Seitenleiste ist aufgeräumt. Dein Profil (mit Bild und Name) und „Konten“ stehen jetzt oben für sich, darunter folgt das Menü.",
-                                      "Neu: Das Kontoblick-Symbol neben der Uhr ist jetzt immer zu sehen, auch bei offenem Fenster. Klick holt Kontoblick nach vorn, Rechtsklick zeigt das kleine Menü.",
-                                      "Neu: Frisch installiert läuft Kontoblick bei Klick auf X im Hintergrund weiter. Wer Kontoblick schon nutzt, behält seine Einstellung. Der Eintrag im Profil ist verständlicher beschrieben.",
-                                      "Verbessert: Der Rundgang steht jetzt unter „Hilfe“.",
-                                      "Verbessert: Budgets werden nicht mehr aufgerundet. Der Vorschlag wird auf den ganzen Euro gerundet, Cent-Beträge bleiben exakt.",
-                                      "Verbessert: Kategorien ohne Budget sind jetzt übersichtliche Karten statt einer langen Liste.",
-                                      "Behoben: Die Datumsauswahl (zum Beispiel bei geplanten Ausgaben) ruckelte beim Scrollen. Es gibt jetzt einen Kalender zum direkten Anklicken.",
-                                      "Geändert: Business-Konten lassen sich unter „Konten“ nicht mehr einstellen. Business kommt als eigenes Programm."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.11",
-                        "notes":  [
-                                      "Behoben: Das Update über die Setup-Datei beendet Kontoblick jetzt auch dann, wenn es im Infobereich der Taskleiste läuft.",
-                                      "Neu: Der Update-Hinweis zeigt alle Neuerungen seit deiner Version, auch wenn du Versionen übersprungen hast."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.10",
-                        "notes":  [
-                                      "Neu: Anzeigename im Profil, der mit deinem Feedback mitgeschickt wird.",
-                                      "Neu: X kann Kontoblick in den Infobereich schicken (Profil, Fenster), mit eigenem Menü und Animation.",
-                                      "Verständliche Meldung und Neu verbinden, wenn die Freigabe bei der Bank nicht mehr gültig ist."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.9",
-                        "notes":  [
-                                      "Das Diagramm hinter Verfügbar passt sich jetzt dem gewählten Monat an."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.8",
-                        "notes":  [
-                                      "Bargeldkonten (bis zu drei, mit eigenem Namen) und ein Diagramm hinter Verfügbar.",
-                                      "Profilbild, das nur für dich sichtbar ist, und ein neu sortiertes Profil.",
-                                      "Aktualisieren lädt nur noch Neues, und Zahlen springen dabei nicht mehr.",
-                                      "Neuer Feedback-Stand: Kommt im nächsten Update."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.7",
-                        "notes":  [
-                                      "Kurze Windows-Benachrichtigungen für Updates, Antworten auf dein Feedback und ablaufende Bankfreigaben.",
-                                      "Neuer Feedback-Stand „Bitte testen“: Du kannst das Feedback danach selbst als erledigt markieren.",
-                                      "Antworten mit gleichzeitiger Änderung des Stands."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.6",
-                        "notes":  [
-                                      "Vorgemerkte Zahlungen sind in den Buchungen deutlich markiert.",
-                                      "Eine für Montag vorgemerkte Zahlung erscheint schon am Freitag im laufenden Monat."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.5",
-                        "notes":  [
-                                      "Behoben: PayPal und andere Banken lehnten die Abfrage wegen eines Datums in der Zukunft ab.",
-                                      "Screenshots im Feedback-Eingang lassen sich groß ansehen, zoomen und speichern."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.4",
-                        "notes":  [
-                                      "Besser eingeordnete Buchungen: viel weniger Sonstiges, dazu fünf neue Kategorien.",
-                                      "Sparquote nach Gehaltsmonat, Datenexport im Profil und die .pem-Datei lässt sich in die Einrichtung ziehen.",
-                                      "Kontoblick öffnet sich nur noch einmal, Links lassen sich kopieren."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.3",
-                        "notes":  [
-                                      "Das Fenster lässt sich schon beim Starten und Laden verschieben, minimieren und schließen.",
-                                      "Schnelleres Laden der Umsätze: Monate werden zwei auf einmal geholt.",
-                                      "Die Oberfläche hängt beim Speichern der Daten nicht mehr."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.2",
-                        "notes":  [
-                                      "Neu: Du siehst bei deinem Feedback den Stand (Eingegangen, In Arbeit, Nachfrage, Erledigt, Wird nicht umgesetzt).",
-                                      "Der Finanzplan rechnet mit deinem Gehaltsmonat und erkennt den Gehaltstag selbst.",
-                                      "Einladungs-Schlüssel werden in der Verwaltung maskiert angezeigt."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.1",
-                        "notes":  [
-                                      "Der Finanzplan rechnet mit deinem Gehaltsmonat: Dein Monat beginnt an dem Tag, an dem dein Gehalt kommt.",
-                                      "Der Gehaltstag wird automatisch erkannt und lässt sich im Finanzplan ändern.",
-                                      "Behoben: Die Stichtage Anfang und Mitte Monat berücksichtigen jetzt das Gehalt und das Budget der Tage danach."
-                                  ]
-                    },
-                    {
-                        "version":  "5.0.0",
-                        "notes":  [
-                                      "Family \u0026 Friends: bereit für den Einsatz im Freundes- und Familienkreis.",
-                                      "Geprüfte Rechnungen, neue Hilfe-Seite, verschlüsselte Datensicherung und Hinweis vor dem Ablauf der Bankfreigabe.",
-                                      "Fenster öffnen im Vordergrund, Hinweis nach einem unerwarteten Beenden, deutlich kleineres Setup."
-                                  ]
-                    },
-                    {
-                        "version":  "4.9.7",
-                        "notes":  [
-                                      "Rechnungen geprüft und korrigiert (Finanzplan, Monatsenden, Abos, Kategorien, Vormerkungen).",
-                                      "Neue Hilfe-Seite, verschlüsselte Datensicherung und Hinweis vor dem Ablauf der Bankfreigabe.",
-                                      "Besserer Schutz der gespeicherten Daten und verständlichere Fehlermeldungen."
-                                  ]
-                    },
-                    {
-                        "version":  "4.9.3",
-                        "notes":  [
-                                      "Weicheres Scrollen mit dem Mausrad: feine Schritte eines frei laufenden Rads kommen 1:1 an, schnelles Drehen beschleunigt."
-                                  ]
-                    },
-                    {
-                        "version":  "4.9.2",
-                        "notes":  [
-                                      "Profil als eigene Seite: Nutzername (alle 14 Tage änderbar), Profilfarbe, Passwort ändern, Konto löschen.",
-                                      "Neuer Slogan: \"Dein Konto im Blick\"."
-                                  ]
-                    },
-                    {
-                        "version":  "4.9.1",
-                        "notes":  [
-                                      "Neu: optionales Profil mit Nutzername und Farbe. Ohne Konto bleibst du voll anonym.",
-                                      "Neue Feedback-Art \"Optik\". E-Mail-Adressen werden nie ausgeschrieben.",
-                                      "\"Wiederkehrend\" heißt jetzt kurz \"Abos\"."
-                                  ]
-                    },
-                    {
-                        "version":  "4.9.0",
-                        "notes":  [
-                                      "Updates direkt in der App: neue Version sehen, ein Klick, App startet neu.",
-                                      "Neue Startanimation und ein kurzer Rundgang durch die wichtigsten Bereiche."
-                                  ]
-                    }
-                ]
+    "version": "5.4.1",
+    "file": "Kontoblick-Beta-Setup-5.4.1.exe",
+    "sha256": "1df9a627cd7bb7284c97d047c0807daf36bd3ce9017a036235f1863d082fad22",
+    "size": 18718208,
+    "virustotal": false,
+    "notes": [
+        "Neu: Die Android App (BETA) gibt es jetzt auf unserer Website. Unter „Profil“, „Smartphone“ zeigt „Herunterladen“ einen QR-Code: Scanne ihn mit dem Smartphone, und du kommst direkt zum Download."
+    ],
+    "history": [
+        {
+            "version": "5.4.1",
+            "notes": [
+                "Neu: Die Android App (BETA) gibt es jetzt auf unserer Website. Unter „Profil“, „Smartphone“ zeigt „Herunterladen“ einen QR-Code: Scanne ihn mit dem Smartphone, und du kommst direkt zum Download."
+            ]
+        },
+        {
+            "version": "5.4.0",
+            "notes": [
+                "Neu: Das Smartphone kann die Bank unterwegs selbst fragen, auch wenn der PC aus ist. Das ist anfangs ausgeschaltet: Erlaube es unter „Profil“, „Smartphone“ und schalte es dann in der Android App ein. Es läuft wie am PC direkt über Enable Banking, ohne Server von uns.",
+                "Neu: Die Android App lässt sich mit Fingerabdruck oder der PIN des Smartphones sperren. Für den eigenen Bankabruf ist die Sperre Pflicht.",
+                "Verbessert: Ist der PC nicht erreichbar, merkt das Smartphone das schneller."
+            ]
+        },
+        {
+            "version": "5.3.1",
+            "notes": [
+                "Neu: Fehler in der Android App meldest du direkt dort, auch mit Screenshots. Die Meldung geht über deinen PC an den Entwickler. Die Smartphone-App ist noch ganz frisch, darauf weist Kontoblick jetzt deutlich hin.",
+                "Behoben: Raten rund um den Monatswechsel. Wurde eine Rate vom 30. erst am 2. gebucht, fehlte die nächste in der Vorschau. Kam die vom 1. schon am 30., stand sie gleich noch einmal drin. Dasselbe gilt für das Gehalt.",
+                "Behoben: Die letzte Rate einer Schuld zählt nur noch mit dem Rest, danach plant Kontoblick keine weitere ein.",
+                "Behoben: Ein von Hand vorgezogenes Gehalt zählte in „Verfügbar danach“ doppelt. Verschobene Geldeingänge gelten jetzt auch in der Cashflow-Vorschau und an festen Stichtagen.",
+                "Behoben: „Verfügbar bis zum nächsten Geldeingang“ zog immer den ganzen Rest deiner Budgets ab, auch wenn das Geld schon morgen kommt. Jetzt zählt nur der Teil bis dahin.",
+                "Behoben: „Verfügbar danach“ enthielt je nach Länge des Monats schon das übernächste Gehalt.",
+                "Behoben: Eine Rate zählte doppelt, wenn die Bank bei der Abbuchung länger heißt als in deiner Schuld („Santander“ und „Santander Consumer Bank“).",
+                "Behoben: Ohne erkannten Geldeingang ließ der Finanzplan Fixkosten und Raten weg. Jetzt rechnet er bis zum Monatsende.",
+                "Behoben: Bei Umbuchungen zwischen eigenen Konten zählte manchmal nur eine Seite als Umbuchung und die andere als Einnahme oder Ausgabe.",
+                "Behoben: War Kontoblick länger nicht offen, blieb ein angefangener Monat für immer unvollständig. Er wird jetzt nachgeladen.",
+                "Behoben: „Stand“ unten links zeigt nur noch dann die aktuelle Uhrzeit, wenn wirklich eine Bank geantwortet hat.",
+                "Verbessert: Nach Weihnachtsgeld oder einer Nachzahlung rechnet Kontoblick beim nächsten Mal wieder mit dem normalen Gehalt.",
+                "Verbessert: Vorschläge für Budgets verteilen seltene Ausgaben auf alle drei Monate. Das Tempo der Sparziele rechnet mit den wirklichen Tagen."
+            ]
+        },
+        {
+            "version": "5.3.0",
+            "notes": [
+                "Neu: Kontoblick auf dem Smartphone (BETA, Android). Unter „Profil“ findest du jetzt „Smartphone“. Dort verbindest du die Android App mit einem QR-Code oder einem Textcode und siehst Konten, Buchungen, Budgets, Schulden und Ziele auch unterwegs auf dem letzten Stand. Änderungen gehen in beide Richtungen. Die Daten laufen verschlüsselt direkt zwischen PC und Smartphone im selben Netz, ohne Server. Deine Bankzugänge bleiben am PC."
+            ]
+        },
+        {
+            "version": "5.2.9",
+            "notes": [
+                "Verbessert: Das Setup kann ohne Fenster installieren, wenn LAUDY HUB es startet. Am Programm selbst ändert sich nichts."
+            ]
+        },
+        {
+            "version": "5.2.8",
+            "notes": [
+                "Design: Neuer Versionsverlauf unter Updates. Alle Versionen stehen in einer Liste, jede Neuerung trägt links ihre Art (Neu, Verbessert, Behoben, Design, Geändert) in eigener Farbe. Deine installierte Version ist markiert. Auch die Update-Karte zeigt die Art jeder Neuerung.",
+                "Geändert: Der Umschalter Stable/Dev erscheint nur noch, wenn gerade eine Test-Version bereitsteht.",
+                "Behoben: Beim Deinstallieren löscht das Setup nur noch die Dateien, die es selbst installiert hat. Wer Kontoblick in einen Ordner mit eigenen Dateien installiert hatte, verlor sonst beim Entfernen alles darin."
+            ]
+        },
+        {
+            "version": "5.2.7",
+            "notes": [
+                "Neu: Beim Tagesgeld lassen sich die geschätzten Zinsen anpassen. Liegt die Schätzung über dem, was die Bank wirklich angibt, trägst du unter „Geschätzte Zinsen anpassen“ den richtigen Betrag ein. Ab da schätzt Kontoblick von diesem Betrag aus weiter.",
+                "Neu: Buchungen beim Tagesgeld (Einzahlung, Auszahlung, Zinsen) lassen sich mit einem Klick ändern, zum Beispiel zu hoch eingetragene Zinsen. Bisher ging nur Löschen."
+            ]
+        },
+        {
+            "version": "5.2.6",
+            "notes": [
+                "Neu: Bei jeder Schuld mit Rate steht jetzt, wann voraussichtlich die letzte Rate fällig ist. Kontoblick zählt dafür die übrigen Raten ab der nächsten fälligen Monat für Monat weiter. Ist ein Fälligkeitstag hinterlegt, steht das genaue Datum da, sonst der Monat."
+            ]
+        },
+        {
+            "version": "5.2.5",
+            "notes": [
+                "Behoben: Scheiterte ein Update, das Kontoblick selbst installiert, schloss sich die App ohne Hinweis und startete nicht neu. Jetzt öffnet sich das Setup mit der Fehlermeldung. Dort kannst du es erneut versuchen oder die bisherige Version weiter nutzen."
+            ]
+        },
+        {
+            "version": "5.2.4",
+            "notes": [
+                "Neu: Steht dein Feedback auf „Nachfrage“, kannst du direkt in Kontoblick darauf antworten. Deine Antwort erscheint im Verlauf, und das Feedback geht zurück an den Entwickler.",
+                "Behoben: Auf kleineren Bildschirmen oder mit hoher Skalierung (etwa Laptops mit 125–150 %) ragte das Fenster beim Start über den Bildschirmrand. Passt die gemerkte Größe nicht, startet Kontoblick jetzt maximiert.",
+                "Neu: Eigene Benachrichtigungen im Kontoblick-Design mit eigenem Klang, unten rechts über der Taskleiste. Mehrere Meldungen stapeln sich, ein Klick öffnet Kontoblick an der passenden Stelle. Bei „Nicht stören“, im Vollbild oder bei gesperrtem Bildschirm bleibt Kontoblick still. Klappt das eigene Fenster nicht, kommen wie bisher die Windows-Benachrichtigungen."
+            ]
+        },
+        {
+            "version": "5.2.3",
+            "notes": [
+                "Neu: „Mit Windows starten“ im Profil unter „Fenster“. Eingeschaltet startet Kontoblick bei der Windows-Anmeldung still im Hintergrund: Das Fenster bleibt zu, das Symbol neben der Uhr öffnet es. Der Schalter folgt auch Änderungen im Task-Manager; beim Deinstallieren wird der Eintrag entfernt.",
+                "Geändert: Als Herausgeber steht jetzt „LaudyMedia“ (Task-Manager, Apps & Features). Deine Daten ziehen dafür beim ersten Start einmal in den Ordner „LaudyMedia“ um; der alte Ordner bleibt als Sicherung liegen."
+            ]
+        },
+        {
+            "version": "5.2.2",
+            "notes": [
+                "Neu: Unter Konten gibt es „Tagesgeld hinzufügen“ für ein Tagesgeld, das sich nicht abrufen lässt. Es hat Buchungen: Einzahlung, Auszahlung und „Zinsen erhalten“. Der Stand ergibt sich aus Grundstand, Buchungen und Zinsen.",
+                "Neu: Zinssatz pro Jahr. Kontoblick schätzt daraus die aufgelaufenen Zinsen (einfache Tageszinsen) und kennzeichnet sie als Schätzung. Trägst du die echte Gutschrift der Bank ein, beginnt die Schätzung neu.",
+                "Neu: Überweisungen automatisch zuordnen. Heißt das Tagesgeld hier genauso wie bei der Bank („Urlaub“) und steht der Name in der Überweisung („To Urlaub“, „an Urlaub“), erscheint sie auf dem Konto als Einzahlung oder Auszahlung und zählt nicht als Ausgabe. Erkannt wird ab einem Stichtag, den du wählst; erkannte Buchungen lassen sich löschen.",
+                "Neu: Beim Tagesgeld (und bei von Hand geführten Sparzielen) entscheidest du mit dem Schalter „Zum Verfügbaren zählen“, ob der Betrag zu „Verfügbar“ und zum Finanzplan gehört. Bargeldkonten („Mitrechnen“) und Sparkonten der Bank („Sparkonto“) hatten diesen Schalter schon."
+            ]
+        },
+        {
+            "version": "5.2.1",
+            "notes": [
+                "Neu: Während der Beta meldet Kontoblick beim Start seine installierte Version zusammen mit der zufälligen Geräte-Kennung an den Entwickler, damit er sehen kann, wer auf dem neuesten Stand ist. Es werden keine Namen, E-Mail-Adressen oder Kontodaten gesendet. Zum öffentlichen Release entfällt das wieder.",
+                "Behoben: Ein Betrag mit Punkt und führender Null, zum Beispiel „0.500“, wurde als 500 gelesen. Jetzt sind es 50 Cent. Tausenderpunkte („1.234“) funktionieren wie bisher.",
+                "Behoben: Eine als Einnahme markierte Buchung mit leerem Namen machte alle Geldeingänge zur regelmäßigen Einnahme und verfälschte Cashflow und Finanzplan. Jetzt passt ein leerer Suchtext auf nichts.",
+                "Behoben: Beim Einspielen einer Sicherung können Belege nur noch im Kontoblick-Ordner landen, auch wenn die Sicherung aus unbekannter Quelle stammt.",
+                "Behoben: Der Dateiname eines Updates wird vor dem Speichern von Pfadanteilen befreit."
+            ]
+        },
+        {
+            "version": "5.2.0",
+            "notes": [
+                "Neu: Neues App-Symbol. Kontoblick bekommt ein neues Logo mit Bank, Geldbörse und Euro-Münze, in der App, im Installer, in der Taskleiste und auf der Webseite.",
+                "Behoben: Termine und Zeiträume verrutschen bei der Zeitumstellung nicht mehr (Stichtag, wöchentliche Zahlungen, Gehaltsmonat, Ablauf der Freigabe).",
+                "Behoben: Eine Schuld mit kurzem Namen (zum Beispiel „ING“) passt nicht mehr auf Buchungen wie „Shopping“. Der Name muss als ganzes Wort vorkommen.",
+                "Behoben: Wird eine Schuldzahlung zurückgenommen, die größer war als der Restbetrag, stimmt der Restbetrag danach wieder.",
+                "Behoben: Bei Schulden sind keine negativen Beträge mehr möglich.",
+                "Behoben: „Lohnsteuer“ zählt nicht mehr als Gehalt, und „Spa“ wird als Körperpflege erkannt.",
+                "Behoben: Gibt man im Budget-Feld keine Zahl ein, bleibt das bisherige Budget erhalten, statt gelöscht zu werden.",
+                "Neu: Die Sicherung enthält jetzt auch Belege und Profilbild. Ältere Sicherungen lassen sich weiter einspielen.",
+                "Neu: „Trennen“ beendet die Freigabe auch bei Enable Banking. Klappt das nicht (zum Beispiel ohne Internet), weist Kontoblick darauf hin.",
+                "Behoben: Bricht man bei der Bank die Freigabe ab, zeigt der Browser nicht mehr „Bank verbunden“. Fremde Aufrufe der Rückleitung brechen die Anmeldung nicht mehr ab.",
+                "Behoben: Ist die Datendatei beim Start kurz gesperrt (zum Beispiel durch den Virenscanner), versucht Kontoblick es erneut, statt auf einen älteren Stand auszuweichen."
+            ]
+        },
+        {
+            "version": "5.1.16",
+            "notes": [
+                "Neu: Wer Zugang zum Dev-Kanal hat, bekommt bei „Nach Updates suchen“ auch auf Stable eine neuere Test-Version angeboten. „Test-Version laden“ wechselt auf den Dev-Kanal und lädt sie, „Später“ bleibt auf Stable.",
+                "Neu: Wartet eine Test-Version, zeigt ein kleiner orangefarbener Punkt bei „Updates“ in der Seitenleiste das an. Unter „Updates“ steht dann ein Hinweis mit „Test-Version ansehen“."
+            ]
+        },
+        {
+            "version": "5.1.15",
+            "notes": [
+                "Behoben: Bei Buchungen von „Telekom Deutschland GmbH congstar“ erschien das Telekom-Logo statt congstar.",
+                "Neu: Buchungen lassen sich umbenennen. Im Fenster „Buchung bearbeiten“ gibt es den Bereich „Name“. Mit dem Schalter „Alle Buchungen mit diesem Namen umbenennen“ gilt der neue Name für alle gleichnamigen Buchungen. Unter dem neuen Namen steht klein der Originalname, und „Zurücksetzen“ stellt ihn wieder her. Abos, Schulden und Regeln erkennen Buchungen weiter am Originalnamen.",
+                "Neu: Logos für Deutsche Post, rufmobil.nrw, Starlight Express, gamescom, DoktorABC, Factory Dorsten/Bottrop und Joyn. EDEKA wird auch bei „E-Center“ erkannt, Too Good To Go auch bei „Too Good Too Go“ und „TGTG“. Das Movie-Park-Logo ist größer.",
+                "Neu: An eine Buchung lassen sich mehrere Belege anhängen (bis zu 10, JPG, PNG, WebP oder PDF). Bisherige Belege bleiben erhalten.",
+                "Neu: Hat ein Konto einen eigenen Namen, steht darunter klein der Originalname der Bank.",
+                "Neu: Logos für beyerdynamic, Deutsche Glasfaser, Die Grünen, Kreis Coesfeld und Apotheken. Burger King wird auch bei „Burger-King“ erkannt.",
+                "Neu: „Kreis Coesfeld“ zählt als Gebühren & Steuern.",
+                "Neu: Neue Symbole in der Seitenleiste: Bank mit vier Säulen bei Konten, Listensymbol bei Finanzplan, Karte bei Schulden und eine einzelne Sprechblase bei Feedback.",
+                "Behoben: Wurde der PC heruntergefahren, während Kontoblick lief, meldete der nächste Start fälschlich „unerwartet beendet“. Das Herunterfahren wird jetzt früher erkannt und gilt nicht mehr als Absturz.",
+                "Neu: Absturzfenster. Wurde Kontoblick unerwartet beendet, öffnet sich beim nächsten Start ein Fenster mit dem Crashlog (ohne Kontodaten). Du kannst ihn als „Crashlog.txt“ speichern oder mit einem Klick im Feedback anhängen.",
+                "Neu: Feedback überarbeitet. Bis zu 6 Anhänge pro Nachricht (Bilder, Textdateien, Crashlog.txt), auch per Drag & Drop. Eigene Nachrichten lassen sich löschen. Im Eingang (Entwickler) liegen Neues, In Arbeit, „Später“ und Erledigtes in getrennten Fächern, „Kommt später“ blockiert den Eingang nicht mehr. Einladungen und Live-Status stehen gemeinsam unter „Verwaltung“. Die Datenbank-Neuerungen stehen in supabase/feedback-v2.sql.",
+                "Neu: „Aktualisieren“ sitzt jetzt rechts auf der Höhe der Monatswahl statt unten links in der Seitenleiste.",
+                "Neu: „Letzte Buchungen“ zeigt zehn Einträge pro Seite mit einem schmalen Seitenwechsel darunter.",
+                "Neu: Firmenlogos. Bekannte Marken (zum Beispiel Amazon, Lidl, REWE, Netflix, Spotify, PayPal, Deutsche Bahn, Kinoheld, Aral, DHL; rund 125) zeigen in Buchungen, im Buchungsfenster und bei den Abos ihr Logo statt eines Buchstabens. Die Logos sind in der App enthalten: Es wird nichts aus dem Internet geladen und kein Händlername an einen Dienst gesendet. Unbekannte Händler behalten den Buchstaben, es wird nie geraten.",
+                "Neu: Das Fenster „Buchung bearbeiten“ ist neu gestaltet: Kopf mit Händler-Badge und Farbhauch der Kategorie, Kategorien mit Farbpunkt, Notiz, Umbuchung und Beleg als übersichtliche Karten.",
+                "Neu: Frischere Optik. Klarere, größere Symbole in der Seitenleiste, farbige Karten bei Einnahmen, Ausgaben und Gespart und ein weicher Farbverlauf im Hintergrund.",
+                "Behoben: Bei Sparkassen stand bei den Konten „Freigabe nicht mehr gültig“, obwohl die Freigabe noch lief. In Wahrheit hatte die Bank nur das Tageslimit für automatische Abrufe gemeldet (PSD2). Jetzt sagt Kontoblick das auch so und zeigt den zuletzt gespeicherten Stand.",
+                "Neu: Kontoblick schont das Abruf-Limit der Banken. Meldet die Bank das Tageslimit, fragt die App für dieses Konto heute nicht weiter an (auch nicht nach einem Neustart). Ältere Monate, die schon im Archiv liegen, und vorgemerkte Umsätze älterer Monate werden nicht mehr bei jedem Start neu geholt. Das sind deutlich weniger Anfragen pro Start.",
+                "Behoben: N26 und andere Banken lehnen vorgemerkte Umsätze bis zum Monatsende mit „Range cannot be in the future“ ab. Kontoblick liest jetzt auch den genauen Grund der Bank und wiederholt den Abruf mit „gestern“ als Enddatum. Vorher blieb dort ein Fehler stehen.",
+                "Behoben: „Error interacting with ASPSP“ heißt jetzt verständlich, dass die Bank selbst einen internen Fehler meldet. Scheitern nur ältere Monate bei der Bank, erscheint beim Konto kein Fehler mehr, solange der aktuelle Monat lädt.",
+                "Behoben: Lehnt die Bank nur die vorgemerkten Umsätze ab, lädt Kontoblick die gebuchten Umsätze trotzdem.",
+                "Behoben: „Freigabe nicht mehr gültig, verbinde neu“ erscheint nur noch, wenn die Freigabe laut Ablaufdatum wirklich abgelaufen ist. Sonst steht dort, dass die Bank diesen Abruf ablehnt. Ein Fehler verschwindet außerdem, sobald ein Abruf wieder klappt."
+            ]
+        },
+        {
+            "version": "5.1.14",
+            "notes": [
+                "Behoben: Sparkonten werden nicht mehr mitgerechnet. Kontoblick erkennt sie jetzt selbst, an der Kontoart der Bank oder am Namen (Sparkonto, Tagesgeld, Festgeld, Savings ...). Nicht jedes Sparkonto wird erkannt: Mit dem Schalter bei den Konten stellst du es jederzeit selbst ein.",
+                "Behoben: Konten mit seltsamen Bezeichnungen der Bank (Codes, Zahlenfolgen, Großbuchstaben) bekommen einen lesbaren Namen, zum Beispiel „Sparkonto ··1234“.",
+                "Behoben: Kommt das Gehalt am Monatsende mal ein, zwei Tage früher, zählt es jetzt zum richtigen Gehaltsmonat. Vorher stand dort „Keine Einnahmen“, und die Prognose im Finanzplan rutschte ins Minus. Ist das Gehalt ein paar Tage überfällig, rechnet der Finanzplan mit „heute“ statt ohne Einnahmen.",
+                "Behoben: Cashflow-Vorschau bei Einnahmen am Monatsende. Das Gehalt wird am üblichen Tag erwartet (zum Beispiel am 30.) und nicht mehr Tag für Tag nach vorn geschoben. Ist es ein paar Tage überfällig, steht es heute in der Vorschau, statt ganz zu fehlen.",
+                "Neu: „Das ist eine Einnahme“. In einer Einnahme-Buchung lässt sich festlegen, dass sie regelmäßig kommt (zum Beispiel Gehalt). Sie zählt dann in Cashflow und Finanzplan als monatliche Einnahme, auch wenn die automatische Erkennung sie nicht findet, etwa weil der Name wechselt oder die Beträge schwanken.",
+                "Neu: „Sonstiges aufräumen“ bei den Buchungen. Kontoblick zeigt die Händler aus „Sonstiges“ nacheinander, du wählst eine Kategorie, und sie gilt für alle bisherigen und künftigen Buchungen dieses Händlers."
+            ]
+        },
+        {
+            "version": "5.1.13",
+            "notes": [
+                "Neu: Dev-Kanal für ausgewählte Tester. Wer dafür freigeschaltet ist, kann unter „Updates“ zwischen Stable und Dev wechseln, Test-Versionen laden und melden, ob ein Fehler behoben ist. Für alle anderen ändert sich nichts."
+            ]
+        },
+        {
+            "version": "5.1.12",
+            "notes": [
+                "Behoben: Die Meldung „Die letzte Sitzung wurde nicht sauber beendet“ erschien manchmal beim Start, obwohl nichts schiefgelaufen war, zum Beispiel wenn Windows heruntergefahren oder du abgemeldet wurdest, während Kontoblick offen war. Das zählt jetzt als normales Beenden. Taucht die Meldung trotzdem noch auf, gib das bitte unter „Feedback“ als Fehler an."
+            ]
+        },
+        {
+            "version": "5.1.11",
+            "notes": [
+                "Verbessert: Beträge lassen sich jetzt auch mit Punkt statt Komma eingeben (zum Beispiel 12.50), etwa bei Schulden, Sparzielen, Budgets, Buchungen und im Plan. Die Schreibweise mit Komma und Tausenderpunkt (1.234,56) funktioniert weiter."
+            ]
+        },
+        {
+            "version": "5.1.10",
+            "notes": [
+                "Neu: Vorgemerkte Buchungen stehen jetzt getrennt von den gebuchten. In der Übersicht steht unter Letzte Buchungen eine Zeile Vorgemerkte Buchungen zum Aus- und Einklappen, auf der Seite Buchungen steht sie über den Tageslisten."
+            ]
+        },
+        {
+            "version": "5.1.9",
+            "notes": [
+                "Verbessert: Die Live-Meldung oben im Fenster hat jetzt eine fette Überschrift und darunter den Text, damit man sofort sieht, worum es geht."
+            ]
+        },
+        {
+            "version": "5.1.8",
+            "notes": [
+                "Neu: Läuft bei Kontoblick oder der Bank-Anbindung gerade etwas nicht rund, erscheint oben im Fenster eine farbige Meldung (rot bei Störungen, orange bei Warnungen, blau bei Hinweisen). Sie verschwindet von selbst, sobald das Problem behoben ist.",
+                "Behoben: Die Fenstergröße wird jetzt zuverlässig gemerkt, auch wenn man Kontoblick über X schließt.",
+                "Behoben: Beim Start kommt das Fenster nur noch ein einziges Mal nach vorn.",
+                "Behoben: Ein Rechtsklick auf das Kontoblick-Symbol neben der Uhr lässt ein offenes Fenster jetzt in Ruhe und zeigt das normale Windows-Menü.",
+                "Behoben: Startest du Kontoblick, obwohl es schon läuft, öffnet sich kein zweites Fenster mehr, das kurz aufpoppt. Das vorhandene Fenster kommt nach vorn."
+            ]
+        },
+        {
+            "version": "5.1.7",
+            "notes": [
+                "Neu: Kontoblick merkt sich die Größe des Fensters (und ob es maximiert war) und öffnet beim nächsten Start genau so, statt immer in der Standardgröße."
+            ]
+        },
+        {
+            "version": "5.1.6",
+            "notes": [
+                "Behoben: Buchungen vom selben Tag stehen jetzt in der richtigen Reihenfolge (neueste oben), auch bei Banken, die ihre Umsätze mit der ältesten zuerst liefern. Vorgemerkte Buchungen stehen am jeweiligen Tag ganz oben.",
+                "Neu (zum Testen): Bei Buchungen steht die Uhrzeit, sofern die Bank eine mitliefert. Eigene Buchungen zeigen immer ihre Uhrzeit.",
+                "Verbessert: Die Anleitung für Enable Banking ist kürzer und einfacher. Alle Angaben, die dort einzutragen sind, lassen sich mit einem Klick kopieren.",
+                "Neu: Bei Rückmeldungen gibt es den Stand Kommt später."
+            ]
+        },
+        {
+            "version": "5.1.5",
+            "notes": [
+                "Neu: Wer Kontoblick mit einem Schlüssel nutzt, kann jetzt selbst bis zu 2 Personen einladen (Feedback, Bereich Einladen). Du siehst, ob Einladungen offen oder eingelöst sind, kannst unbenutzte zurücknehmen und eingelöste sperren. Wer eingeladen wurde, kann nicht weiter einladen.",
+                "Datenschutz: Der Entwickler sieht nur Anzahlen, nie Namen. Deine Notiz zu einer Einladung bleibt auf deinem Computer."
+            ]
+        },
+        {
+            "version": "5.1.4",
+            "notes": [
+                "Behoben: Buchungen vom selben Tag bleiben jetzt in einer festen Reihenfolge (zuerst nach Datum und Uhrzeit) und springen nicht mehr durcheinander.",
+                "Behoben: Der Hinweis über ein unerwartetes Beenden erschien manchmal ohne Grund, zum Beispiel nach einem Update.",
+                "Behoben: Ändert man bei einer eigenen Buchung das Datum, bleibt die Uhrzeit erhalten."
+            ]
+        },
+        {
+            "version": "5.1.2",
+            "notes": [
+                "Behoben: Beim Verbinden einer Bank oder beim Aktualisieren erschien manchmal \"Connection closed before full header was received\". Kontoblick versucht es bei einer unterbrochenen Verbindung jetzt automatisch noch einmal. Hilft das nicht, steht eine verständliche Meldung da, was du prüfen kannst (Internet, VPN, Firewall, Virenscanner)."
+            ]
+        },
+        {
+            "version": "5.1.1",
+            "notes": [
+                "Behoben: Beim Verbinden einer Bank erschien manchmal \"Failed to create server socket ... port = 3000\". Ein abgebrochener oder gescheiterter früherer Versuch hielt die Rückmeldeadresse bis zu 10 Minuten besetzt. Sie wird jetzt sofort wieder freigegeben, und ein neuer Versuch ersetzt einen alten."
+            ]
+        },
+        {
+            "version": "5.1.0",
+            "notes": [
+                "Neu: Die Seitenleiste ist aufgeräumt. Dein Profil (mit Bild und Name) und „Konten“ stehen jetzt oben für sich, darunter folgt das Menü.",
+                "Neu: Das Kontoblick-Symbol neben der Uhr ist jetzt immer zu sehen, auch bei offenem Fenster. Klick holt Kontoblick nach vorn, Rechtsklick zeigt das kleine Menü.",
+                "Neu: Frisch installiert läuft Kontoblick bei Klick auf X im Hintergrund weiter. Wer Kontoblick schon nutzt, behält seine Einstellung. Der Eintrag im Profil ist verständlicher beschrieben.",
+                "Verbessert: Der Rundgang steht jetzt unter „Hilfe“.",
+                "Verbessert: Budgets werden nicht mehr aufgerundet. Der Vorschlag wird auf den ganzen Euro gerundet, Cent-Beträge bleiben exakt.",
+                "Verbessert: Kategorien ohne Budget sind jetzt übersichtliche Karten statt einer langen Liste.",
+                "Behoben: Die Datumsauswahl (zum Beispiel bei geplanten Ausgaben) ruckelte beim Scrollen. Es gibt jetzt einen Kalender zum direkten Anklicken.",
+                "Geändert: Business-Konten lassen sich unter „Konten“ nicht mehr einstellen. Business kommt als eigenes Programm."
+            ]
+        },
+        {
+            "version": "5.0.11",
+            "notes": [
+                "Behoben: Das Update über die Setup-Datei beendet Kontoblick jetzt auch dann, wenn es im Infobereich der Taskleiste läuft.",
+                "Neu: Der Update-Hinweis zeigt alle Neuerungen seit deiner Version, auch wenn du Versionen übersprungen hast."
+            ]
+        },
+        {
+            "version": "5.0.10",
+            "notes": [
+                "Neu: Anzeigename im Profil, der mit deinem Feedback mitgeschickt wird.",
+                "Neu: X kann Kontoblick in den Infobereich schicken (Profil, Fenster), mit eigenem Menü und Animation.",
+                "Verständliche Meldung und Neu verbinden, wenn die Freigabe bei der Bank nicht mehr gültig ist."
+            ]
+        },
+        {
+            "version": "5.0.9",
+            "notes": [
+                "Das Diagramm hinter Verfügbar passt sich jetzt dem gewählten Monat an."
+            ]
+        },
+        {
+            "version": "5.0.8",
+            "notes": [
+                "Bargeldkonten (bis zu drei, mit eigenem Namen) und ein Diagramm hinter Verfügbar.",
+                "Profilbild, das nur für dich sichtbar ist, und ein neu sortiertes Profil.",
+                "Aktualisieren lädt nur noch Neues, und Zahlen springen dabei nicht mehr.",
+                "Neuer Feedback-Stand: Kommt im nächsten Update."
+            ]
+        },
+        {
+            "version": "5.0.7",
+            "notes": [
+                "Kurze Windows-Benachrichtigungen für Updates, Antworten auf dein Feedback und ablaufende Bankfreigaben.",
+                "Neuer Feedback-Stand „Bitte testen“: Du kannst das Feedback danach selbst als erledigt markieren.",
+                "Antworten mit gleichzeitiger Änderung des Stands."
+            ]
+        },
+        {
+            "version": "5.0.6",
+            "notes": [
+                "Vorgemerkte Zahlungen sind in den Buchungen deutlich markiert.",
+                "Eine für Montag vorgemerkte Zahlung erscheint schon am Freitag im laufenden Monat."
+            ]
+        },
+        {
+            "version": "5.0.5",
+            "notes": [
+                "Behoben: PayPal und andere Banken lehnten die Abfrage wegen eines Datums in der Zukunft ab.",
+                "Screenshots im Feedback-Eingang lassen sich groß ansehen, zoomen und speichern."
+            ]
+        },
+        {
+            "version": "5.0.4",
+            "notes": [
+                "Besser eingeordnete Buchungen: viel weniger Sonstiges, dazu fünf neue Kategorien.",
+                "Sparquote nach Gehaltsmonat, Datenexport im Profil und die .pem-Datei lässt sich in die Einrichtung ziehen.",
+                "Kontoblick öffnet sich nur noch einmal, Links lassen sich kopieren."
+            ]
+        },
+        {
+            "version": "5.0.3",
+            "notes": [
+                "Das Fenster lässt sich schon beim Starten und Laden verschieben, minimieren und schließen.",
+                "Schnelleres Laden der Umsätze: Monate werden zwei auf einmal geholt.",
+                "Die Oberfläche hängt beim Speichern der Daten nicht mehr."
+            ]
+        },
+        {
+            "version": "5.0.2",
+            "notes": [
+                "Neu: Du siehst bei deinem Feedback den Stand (Eingegangen, In Arbeit, Nachfrage, Erledigt, Wird nicht umgesetzt).",
+                "Der Finanzplan rechnet mit deinem Gehaltsmonat und erkennt den Gehaltstag selbst.",
+                "Einladungs-Schlüssel werden in der Verwaltung maskiert angezeigt."
+            ]
+        },
+        {
+            "version": "5.0.1",
+            "notes": [
+                "Der Finanzplan rechnet mit deinem Gehaltsmonat: Dein Monat beginnt an dem Tag, an dem dein Gehalt kommt.",
+                "Der Gehaltstag wird automatisch erkannt und lässt sich im Finanzplan ändern.",
+                "Behoben: Die Stichtage Anfang und Mitte Monat berücksichtigen jetzt das Gehalt und das Budget der Tage danach."
+            ]
+        },
+        {
+            "version": "5.0.0",
+            "notes": [
+                "Family & Friends: bereit für den Einsatz im Freundes- und Familienkreis.",
+                "Geprüfte Rechnungen, neue Hilfe-Seite, verschlüsselte Datensicherung und Hinweis vor dem Ablauf der Bankfreigabe.",
+                "Fenster öffnen im Vordergrund, Hinweis nach einem unerwarteten Beenden, deutlich kleineres Setup."
+            ]
+        },
+        {
+            "version": "4.9.7",
+            "notes": [
+                "Rechnungen geprüft und korrigiert (Finanzplan, Monatsenden, Abos, Kategorien, Vormerkungen).",
+                "Neue Hilfe-Seite, verschlüsselte Datensicherung und Hinweis vor dem Ablauf der Bankfreigabe.",
+                "Besserer Schutz der gespeicherten Daten und verständlichere Fehlermeldungen."
+            ]
+        },
+        {
+            "version": "4.9.3",
+            "notes": [
+                "Weicheres Scrollen mit dem Mausrad: feine Schritte eines frei laufenden Rads kommen 1:1 an, schnelles Drehen beschleunigt."
+            ]
+        },
+        {
+            "version": "4.9.2",
+            "notes": [
+                "Profil als eigene Seite: Nutzername (alle 14 Tage änderbar), Profilfarbe, Passwort ändern, Konto löschen.",
+                "Neuer Slogan: \"Dein Konto im Blick\"."
+            ]
+        },
+        {
+            "version": "4.9.1",
+            "notes": [
+                "Neu: optionales Profil mit Nutzername und Farbe. Ohne Konto bleibst du voll anonym.",
+                "Neue Feedback-Art \"Optik\". E-Mail-Adressen werden nie ausgeschrieben.",
+                "\"Wiederkehrend\" heißt jetzt kurz \"Abos\"."
+            ]
+        },
+        {
+            "version": "4.9.0",
+            "notes": [
+                "Updates direkt in der App: neue Version sehen, ein Klick, App startet neu.",
+                "Neue Startanimation und ein kurzer Rundgang durch die wichtigsten Bereiche."
+            ]
+        }
+    ]
 }
